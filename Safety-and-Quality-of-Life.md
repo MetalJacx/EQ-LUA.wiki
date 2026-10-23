@@ -24,8 +24,21 @@ whether your current target is hitting back, and reads the attacker's name from 
 
 ## Zoning
 
-The camp and hunt anchor remember which zone they were set in. If you zone somewhere else while
-pulling, Puller pauses instead of heading for coordinates from the old zone.
+The camp and hunt anchor are saved **per zone** (see [Pull Modes](Pull-Modes#zoning)). When you zone, Puller swaps in the camp and
+anchor you saved for the new zone, if there is one, so coming back to a zone puts your old camp
+back. Pulling still pauses when you zone while it's running, because zoning mid-pull is usually a
+death, an evac or a port. Run `/puller start` to resume, or set a camp first if the zone doesn't
+have one yet.
+
+## Session stats
+
+The line under the status line shows session stats since the script started, or since you
+clicked **Reset**: XP (percent of a level per hour), AA per hour, kills, and plat. `/puller stats`
+prints the same line.
+
+- **Kills** are hostile mobs from your XTarget that died. A mob that despawns or runs off isn't
+  counted.
+- **Plat** is the change in the coin you're carrying, so buying, selling and banking count too.
 
 ## Debug mode
 

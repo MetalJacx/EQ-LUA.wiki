@@ -17,6 +17,20 @@
 - **Lists:** the [Priority and Ignore Lists](Priority-and-Ignore-Lists) and the
   [Pull Arc](Pull-Arc) also narrow what gets picked.
 
+## KS guard
+
+**KS guard** is on by default. It keeps Puller off mobs someone else is already fighting:
+
+- **Damaged mobs:** a mob below 100% HP is never picked.
+- **Other players nearby:** a mob with a player who isn't in your group within **Other Player
+  Radius** (default 40) is skipped. Set the radius to 0 to use the HP check only.
+- **While walking over:** if the mob takes damage before you tag it, Puller drops it and picks
+  another. After your own tag fires, damage is assumed to be yours.
+- **Pulling only:** a mob that aggroes on you anyway is still fought.
+
+EQ doesn't report who an arbitrary mob is fighting, so HP and nearby players are the signals
+Puller has.
+
 ## How the next mob is chosen
 
 Mobs are ranked by **walking distance** (MQ2Nav path length), not straight-line distance. A mob

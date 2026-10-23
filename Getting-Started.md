@@ -32,6 +32,9 @@ the script.
 | `/puller radius <n>` | Set the Pull Radius (Camp, 10-1000) or Hunt Radius (0-1000, 0 = whole zone) for the current mode |
 | `/puller style melee\|ranged\|spell\|item` | Set the pull method |
 | `/puller engage <command>` | Set the On Engage Command (`engage clear` blanks it, `engage` alone shows it) |
+| `/puller fightend <command>` | Set the On Fight End Command (`fightend clear` blanks it, `fightend` alone shows it) |
+| `/puller ksguard on\|off` | Turn the KS guard on or off |
+| `/puller stats` / `/puller stats reset` | Print the session stats, or start them over |
 | `/puller addwp` / `/puller clearwp` | Add a waypoint at your position, or clear all waypoints |
 | `/puller swarm on\|off` | Turn Swarm Pull on or off |
 | `/puller swarm count <n>` | Set the Swarm Pull count (1-20) |
@@ -67,3 +70,6 @@ once nothing hostile is left.
 The status line at the top of the window shows the mode, the current state, the mob it's after
 and whether pulling is active. It's gray while stopped, cyan while resting, yellow while travelling
 or gathering, red while fighting and green while idle.
+
+Under it is a line of session stats: XP, AA, kills and plat per hour. See
+[Session stats](Safety-and-Quality-of-Life#session-stats).

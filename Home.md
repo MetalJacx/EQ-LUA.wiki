@@ -22,12 +22,12 @@ The script lives in the [EQ-LUA repository](https://github.com/MetalJacx/EQ-LUA)
 | Topic | What it covers |
 | --- | --- |
 | [Pull Modes](Pull-Modes) | Camp vs Hunt, Camp Safe Radius |
-| [Pull Methods](Pull-Methods) | Melee/Ranged/Spell/Item, melee range, On Engage Command |
-| [Targeting](Targeting) | Radius, height, level and faction filters, walking-distance picking, map circles |
+| [Pull Methods](Pull-Methods) | Melee/Ranged/Spell/Item, melee range, On Engage and On Fight End commands |
+| [Targeting](Targeting) | Radius, height, level and faction filters, KS guard, walking-distance picking, map circles |
 | [Pull Arc](Pull-Arc) | Limit pulls to a cone in one direction |
 | [Waypoint Patrol](Waypoint-Patrol) | Patrol routes with per-waypoint commands and delays |
 | [Swarm Pull](Swarm-Pull) | Gather several mobs before the fight |
 | [Priority and Ignore Lists](Priority-and-Ignore-Lists) | Per-zone named mobs to pull first, or never pull |
 | [Wait for Loot](Wait-for-Loot) | Hold the next pull while looting |
-| [Resource Gate](Resource-Gate) | Rest when HP, Mana or Endurance is low |
-| [Safety and Quality of Life](Safety-and-Quality-of-Life) | Line of sight, zoning, Force Engage, Debug mode |
+| [Resource Gate](Resource-Gate) | Rest when your HP, Mana or Endurance, or a group member's, is low |
+| [Safety and Quality of Life](Safety-and-Quality-of-Life) | Line of sight, per-zone camps, Force Engage, session stats, Debug mode |

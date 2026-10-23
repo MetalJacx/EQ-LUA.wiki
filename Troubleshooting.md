@@ -7,8 +7,13 @@ sight, XTarget and swarm counts every couple of seconds, which usually shows wha
   [Priority and Ignore Lists](Priority-and-Ignore-Lists).
 - Nothing passes the [level or faction filters](Targeting#filters), or the mob is on the
   Ignore list.
+- The [KS guard](Targeting#ks-guard) is skipping it: the mob is below 100% HP, or another
+  player is near it. Turn it off with `/puller ksguard off` if that's not what you want.
+- A [Pull Spell](Pull-Methods#ranged-spell-and-item) that isn't memorized never fires. The
+  console says so every 10 seconds.
 - The mobs are on another floor and **Height Diff (Z)** is too small. It's measured from you.
-- The [Resource Gate](Resource-Gate) is resting you (the status line says RESTING).
+- The [Resource Gate](Resource-Gate) is resting you or waiting on a group member (the status
+  line says RESTING, with who it's waiting on).
 - [Wait for Loot](Wait-for-Loot) is holding (the status line says IDLE (loot wait)).
 - MQ2Nav isn't loaded or there's no navmesh for the zone.
 
@@ -30,5 +35,5 @@ Puller already moves you to the middle of melee range. If you still miss on some
 
 ## It stopped after I zoned
 
-That's intentional. The camp or anchor belongs to the zone it was set in. Set a new one, then
-`/puller start`. See [Pull Modes](Pull-Modes#zoning).
+That's intentional. Your saved camp or anchor for that zone is restored if you have one; run
+`/puller start` to resume, or set a camp first. See [Pull Modes](Pull-Modes#zoning).

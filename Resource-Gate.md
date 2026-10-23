@@ -8,3 +8,10 @@ sits you down to recover.
 - Each resource (HP, Mana, Endurance) has its own on/off and thresholds. Mana and Endurance are
   ignored on characters that don't have them.
 - A real attack while resting stands you up and lets the fight happen. A brief flicker doesn't.
+
+## Group
+
+**Group** mana and HP use the same start and stop thresholds, measured on the lowest group member
+who is in the zone, online and alive. This is mainly for waiting on your healer. Mana only counts
+members who have mana. The tab shows who is lowest right now, and the status line names them
+while you rest, for example `RESTING (Clericname at 15% mana)`.

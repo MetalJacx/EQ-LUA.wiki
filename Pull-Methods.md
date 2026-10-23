@@ -19,6 +19,8 @@ confirms aggro before dragging it home or fighting it in place.
   when its timer is ready.
 - **Engage Distance** sets how far away to tag from. Puller caps it at the spell's or ranged
   weapon's real range.
+- **Spell** only casts when the spell is ready, so a pull spell on cooldown isn't spammed. If
+  the spell isn't memorized, Puller says so in the console every 10 seconds.
 - Once the fight starts, these styles hand control to your combat script.
 
 ## On Engage Command
@@ -38,4 +40,11 @@ On Engage Command runs whatever you put in it (for example `/assistme`) when a f
 See [Combat Scripts](Combat-Scripts) for what to put here for E3Next, triune.lua and
 KissAssist.
 
-The [Wait for Loot](Wait-for-Loot) settings are also on this tab, below On Engage Command.
+## On Fight End Command
+
+On Fight End Command runs whatever you put in it once each time a fight ends, meaning nothing
+is left attacking you. Use it for a loot command, telling your boxes to med, or a group tell. It
+runs before [Wait for loot](Wait-for-Loot) starts, so a loot command it sends is what that wait
+then sees. `/multiline` works here too. Leave it blank to do nothing.
+
+The [Wait for Loot](Wait-for-Loot) settings are also on this tab, below On Fight End Command.

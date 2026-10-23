@@ -36,6 +36,8 @@ Hunt fights each mob where it was tagged.
 
 ## Zoning
 
-The camp and hunt anchor remember which zone they were set in. If you zone somewhere else while
-pulling, Puller pauses instead of heading for coordinates from the old zone. Set a new camp or
-anchor, then `/puller start`.
+The camp and hunt anchor are saved **per zone**. When you zone, Puller swaps in the camp and
+anchor you saved for the new zone, if there is one, so coming back to a zone puts your old camp
+back. Pulling still pauses when you zone while it's running, because zoning mid-pull is usually a
+death, an evac or a port. Run `/puller start` to resume, or set a camp first if the zone doesn't
+have one yet.
